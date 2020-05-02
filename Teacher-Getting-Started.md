@@ -1,4 +1,4 @@
-Go to `URL HERE`
+Go to [https://teacherportal.hearatale.com/register](https://teacherportal.hearatale.com/register)
 ***
 
 ## Creating account
