@@ -62,7 +62,7 @@ Example request body
         "name": "New Focus Item",
         "program": program,
         "unit": "unit",
-        "sub_unit": "subunit"
+        "subunit": "subunit"
     }
 ```
 Example response body
@@ -91,7 +91,7 @@ Example request body
         "name": "Updated Focus Item",
         "program": program,
         "unit": "unit",
-        "sub_unit": "subunit"
+        "subunit": "subunit"
     }
 ```
 
