@@ -12,7 +12,7 @@ _E.g Brainy-Zoo iOS or Sight Words Android._
 
 **Unit/Sub Unit** – A way to group focus items for easier reference
 
-_E.g Zoo-Animals/Birds _
+_E.g Zoo-Animals/Birds_
 
 **Focus Item** – An individual Question, Video or Task
 
