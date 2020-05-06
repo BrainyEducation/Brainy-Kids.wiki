@@ -6,9 +6,9 @@ Method: `POST`
 Example request body:
 ```javascript
     {
-        "student": studentObject,
-        "program": programObject,
-        "focus_item": focusitemObject,
+        "student": "5c1c3e47adab54fbb7023df7",
+        "program": "5c1c3e55dc6557b9520fef24",
+        "focus_item": "5c1c3e5b2cd7cdda36e3fa57",
         "time_watching": 115, // Time in seconds spent watching 
         "total_video_time": 130 // Time in seconds of the duration of the video
     }
