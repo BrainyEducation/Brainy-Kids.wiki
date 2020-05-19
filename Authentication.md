@@ -24,7 +24,7 @@ If the user is found in our database and the password is correct, you'll be give
             "_id": "5bdf58e7b9bfebb9ee3848d9",
             "name": "George Burdell",
             "email": "teacher@school.edu",
-            "teacher_id": "001",
+            "teacher_id": "aaa",
             "createdAt": "2018-11-04T20:39:03.144Z",
             "updatedAt": "2018-11-29T02:22:47.737Z",
             "__v": 0
@@ -64,7 +64,7 @@ If the teacher is not already found in the database and everything checks out, e
             "_id": "5bdf58e7b9bfebb9ee3848d9",
             "name": "Jane Doe",
             "email": 'teacher@school.edu',
-            "teacher_id": "003",
+            "teacher_id": "aac",
             "createdAt": "2018-11-04T20:39:03.144Z",
             "updatedAt": "2018-11-29T02:22:47.737Z",
             "__v": 0
@@ -82,7 +82,7 @@ Authentication: This route requires no JWT
 Example request body:
 ```javascript
     {
-        id: '001503' // The 6-digit conjoined teacher_id + student_id
+        id: 'aabsb' // The 5-digit conjoined teacher_id + student_id
     }
 ```
 
@@ -94,7 +94,7 @@ Example response body:
         student: {
             "deleted": false,
             "_id": "5bb1495f63240ad534d40c37",
-            "student_id": "109",
+            "student_id": "sb",
             "teacher": "5bdf58e7b9bfebb9ee3848d9",
             "createdAt": "2018-09-30T22:08:33.224Z",
             "updatedAt": "2018-09-30T22:08:33.224Z",
@@ -146,7 +146,7 @@ Example response body:
         teacher: {
             name: "LoggedInTeachers Name",
             email: "teachersEmail@aol.com",
-            teacher_id: "007", //Three digit teacher id as a string
+            teacher_id: "abx", //Three digit teacher id as a string
             _id: "23234a344e9304f909b09c" // Internal id used for API calls
         }
     }
@@ -170,7 +170,7 @@ Example response body:
         status: 'ok',
         teacher: {
             teacher: "398593284923a0099e0099d0", // Internal id of the Teacher this student is associated with
-            student_id: "007", // Three digit student id as a string
+            student_id: "sb", // Two digit student id as a string
             _id: "23234a344e9304f909b09c", // Internal id used for API calls
             deleted: false // True if this student has been deleted
         }
