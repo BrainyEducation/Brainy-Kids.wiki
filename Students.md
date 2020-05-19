@@ -27,7 +27,7 @@ Example response body:
 Route: `/api/student/:id`  
 Method: `GET`  
 Parameters:  
-* `id` is the 3 digit student id 
+* `id` is the 2 digit student id 
 
 Example response body:
 ```javascript
@@ -56,8 +56,8 @@ Method: `POST`
 Example request body
 ```javascript
     {
-        "teacher": "123",
-        "student_id": "456", // The 3 Digit student ID of the new student
+        "teacher": "abc",
+        "student_id": "cd", // The 2 digit student ID of the new student
         "deleted": "false" // Optional. Will almost always be false. Just specifies if the new student should be marked as deleted or not
      }
 ```
@@ -77,15 +77,15 @@ Example reponse body
 Route: `/api/student/:id`  
 Method: `PUT`  
 Parameters:  
-* `id` is the 3 digit student id  
+* `id` is the 2 digit student id  
 
 Example request body  
 *All members are optional*
 ```javascript
     {
-        "student_id": "456",
+        "student_id": "cd",
         "deleted": "true",
-        "teacher": "123"
+        "teacher": "aab"
     }
 ```
 
@@ -105,7 +105,7 @@ Example reponse body
 Route: `/api/student/:id`  
 Method: `DELETE`  
 Parameters:  
-* `id` is the 3 digit student id  
+* `id` is the 2 digit student id  
 
 *Empty request body*  
 Example response body:  
