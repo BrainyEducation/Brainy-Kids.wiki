@@ -178,7 +178,7 @@ Example response body:
 ```
 
 ## Teacher forgot login
-Did you as a teacher forget your password? Never fear! We implemented an email-based password recovery system. If you post an email to this route, the system will use the system's Gmail account brainyhearatale@gmail.com to send a password recovery email in the format: https://teacherportal.hearatale.com/api/session/forgotpassword?tid=' + teacher._id +'?pid=' + passwordResetModel._id
+Did you as a teacher forget your password? Never fear! We implemented an email-based password recovery system. If you post an email to this route, the system will use the system's Gmail account brainykidsapp@gmail.com to send a password recovery email in the format: https://teacherportal.hearatale.com/api/session/forgotpassword?tid=' + teacher._id +'&pid=' + passwordResetModel._id
 
 Route: `/api/session/forgotpassword`  
 Method: `POST`
@@ -201,16 +201,16 @@ Route: `/api/session/forgotpassword`
 Method: `GET`
 Example query:
 ```javascript
-    https://teacherportal.hearatale.com/api/session/forgotpassword?tid=' + teacher._id +'?pid=' + passwordResetModel._id
+    https://teacherportal.hearatale.com/api/session/forgotpassword?tid=' + teacher._id +'&pid=' + passwordResetModel._id
 ```
 
 Example response body:
 ```javascript
 {
     status: 'ok',
-    message: 'Your new password is: ' + DEFAULT_NEW_PASSWORD
+    message: 'Your new password is: ' + NEW_PASSWORD
 }
 ```
 
-(the DEFAULT_NEW_PASSWORD is 'youshouldreallychangethis')
+(the NEW_PASSWORD is a random string of numbers)
 
