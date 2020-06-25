@@ -42,6 +42,30 @@ Example response body:
     }
 ```
 
+Alternatively this route also accepts a join focus_item/analytic action. This request will find the focus item by name if it exists or create if it cannot be found.
+
+Route: `/api/analytics/application`  
+Method: `POST`  
+Example request body:
+```javascript
+    {
+        student: "5c1c3e47adab54fbb7023df7",
+        program: "5c1c3e55dc6557b9520fef24",
+        focus_item_name: "New or focus item by name",
+        focus_item_unit: "new or existing unit",
+        focus_item_subunit: "new or existing subunit",
+        correct_on: 2, // The number of times it took get the question correct
+        time_spent: 65 // The time spent looking at the question
+    }
+```
+Example response body:  
+```javascript
+    {
+        status: 'success',
+        analytic: analyticObject
+    }
+```
+
 ### Most Recent
 Notes: Returns the 10 most recent analytics recorded for the student.
 Route: `/api/analytics/mostrecent`  
